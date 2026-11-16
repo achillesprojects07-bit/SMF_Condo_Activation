@@ -73,7 +73,8 @@ export async function gateway(env, action, payload, fetchImpl = fetch) {
 const REGISTRATION_DEADLINES = [
   { ids: ["RP", "PG"], date: "2026-10-24", closesAt: "2026-10-24T17:00:00+08:00", message: "Registration closed at 5 PM on October 24, 2026." },
   { ids: ["PT", "LE", "AS", "VR"], date: "2026-11-07", closesAt: "2026-11-07T17:15:00+08:00", message: "Registration closed at 5:15 PM on November 7, 2026." },
-  { ids: ["MP", "BW", "MG"], date: "2026-11-14", closesAt: "2026-11-14T17:00:00+08:00", message: "Registration closed at 5 PM on November 14, 2026." }
+  { ids: ["MP", "BW", "MG"], date: "2026-11-14", closesAt: "2026-11-14T17:00:00+08:00", message: "Registration closed at 5 PM on November 14, 2026." },
+  { ids: ["ER", "SR", "MP", "TM"], date: "2026-11-21", closesAt: "2026-11-21T17:00:00+08:00", message: "Registration closed at 5 PM on November 21, 2026." }
 ];
 export function applyRegistrationClosing(info, condoId, now = Date.now()) {
   const id = String(condoId || info?.condo?.id || "").trim().toUpperCase();
