@@ -76,7 +76,8 @@ const REGISTRATION_DEADLINES = [
   { ids: ["MP", "BW", "MG"], date: "2026-11-14", closesAt: "2026-11-14T17:00:00+08:00", message: "Registration closed at 5 PM on November 14, 2026." },
   { ids: ["ER", "SR", "MP", "TM"], date: "2026-11-21", closesAt: "2026-11-21T17:00:00+08:00", message: "Registration closed at 5 PM on November 21, 2026." },
   { ids: ["CE", "VP"], date: "2026-11-28", closesAt: "2026-11-28T17:00:00+08:00", message: "Registration closed at 5 PM on November 28, 2026." },
-  { ids: ["GR"], date: "2026-11-28", closesAt: "2026-11-28T18:00:00+08:00", message: "Registration closed at 6 PM on November 28, 2026." }
+  { ids: ["GR"], date: "2026-11-28", closesAt: "2026-11-28T18:00:00+08:00", message: "Registration closed at 6 PM on November 28, 2026." },
+  { ids: ["ST"], date: "2026-12-05", closesAt: "2026-12-05T17:00:00+08:00", message: "Registration closed at 5 PM on December 5, 2026." }
 ];
 export function applyRegistrationClosing(info, condoId, now = Date.now()) {
   const id = String(condoId || info?.condo?.id || "").trim().toUpperCase();
